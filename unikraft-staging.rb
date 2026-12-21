@@ -5,13 +5,13 @@
 class UnikraftStaging < Formula
   desc "The official CLI for Unikraft Cloud — run any Dockerfile as a microVM that cold-starts in milliseconds."
   homepage "https://unikraft.com"
-  version "0.10.0-staging.8"
+  version "0.10.0-staging.9"
   license "BSD-3-Clause"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.8/unikraft-cli_0.10.0-staging.8_darwin_amd64.tar.gz"
-      sha256 "5ca2ebfa2aa03d1642e26b55d4e3feec843fb26ab99c88e34e70b0417abe85ce"
+      url "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.9/unikraft-cli_0.10.0-staging.9_darwin_amd64.tar.gz"
+      sha256 "d623053f606061327ea3a53e2faa7f3edf73e07e9de1eece9f420e7f2c69e348"
 
       define_method(:install) do
         bin.install "unikraft"
@@ -19,8 +19,8 @@ class UnikraftStaging < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.8/unikraft-cli_0.10.0-staging.8_darwin_arm64.tar.gz"
-      sha256 "b1e59a941b03335a6909257979356eb28669842d271c8f05d866f4228c77c620"
+      url "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.9/unikraft-cli_0.10.0-staging.9_darwin_arm64.tar.gz"
+      sha256 "b3ae08f9645bc0b026db1f37a48d708457b5655d553f03fd0d89ef376a35f312"
 
       define_method(:install) do
         bin.install "unikraft"
@@ -31,16 +31,16 @@ class UnikraftStaging < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.8/unikraft-cli_0.10.0-staging.8_linux_amd64.tar.gz"
-      sha256 "bbbf1bbd3e9b056c4834c61606ca4728ab4fab161ac46f891ad9369c4daa9f06"
+      url "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.9/unikraft-cli_0.10.0-staging.9_linux_amd64.tar.gz"
+      sha256 "9ab70e6355c94c1600b9c4fe458175f1eb86cd137c10a86f4245dad2eeed2be6"
       define_method(:install) do
         bin.install "unikraft"
         man1.install Dir["docs/man/*.1.gz"]
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.8/unikraft-cli_0.10.0-staging.8_linux_arm64.tar.gz"
-      sha256 "4de0756889a161c88f818ce968374d4722df792be897ef32470853a5b5d2824a"
+      url "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.9/unikraft-cli_0.10.0-staging.9_linux_arm64.tar.gz"
+      sha256 "2c3b2c2d733f95d8352170fc22b635122af3f6923ce14b30772bc586d5c8717f"
       define_method(:install) do
         bin.install "unikraft"
         man1.install Dir["docs/man/*.1.gz"]
