@@ -5,7 +5,7 @@
 class KraftkitStaging < Formula
   desc "Build and use highly customized and ultra-lightweight unikernels."
   homepage "https://kraftkit.sh"
-  version "0.13.1-45-gd333620e"
+  version "0.13.1-47-g51ca7225"
   license "BSD-3-Clause"
 
   depends_on "aarch64-elf-binutils"
@@ -24,8 +24,8 @@ class KraftkitStaging < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/unikraft/kraftkit/releases/download/v0.13.1-45-gd333620e/kraft_0.13.1-45-gd333620e_darwin_amd64.tar.gz"
-      sha256 "7b9f9bc7b321f42bfe4a207e16ec7fdc692bbb89f9abeb0ecfa00ad7a05bac3f"
+      url "https://github.com/unikraft/kraftkit/releases/download/v0.13.1-47-g51ca7225/kraft_0.13.1-47-g51ca7225_darwin_amd64.tar.gz"
+      sha256 "36fe6763ca73cfbfb0d1d5b12055e0ebceca89e64bdff4bc2f3addd09c52d315"
 
       def install
         bin.install "kraft"
@@ -33,8 +33,8 @@ class KraftkitStaging < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/unikraft/kraftkit/releases/download/v0.13.1-45-gd333620e/kraft_0.13.1-45-gd333620e_darwin_arm64.tar.gz"
-      sha256 "b7188b98bb49619a8fb7f32c893e76edaccf8caf136cc25a01e946b521114642"
+      url "https://github.com/unikraft/kraftkit/releases/download/v0.13.1-47-g51ca7225/kraft_0.13.1-47-g51ca7225_darwin_arm64.tar.gz"
+      sha256 "56290aba6c43d81ae71d18888ac6abe14d7feab1c0010f300bdcf999f2ff895f"
 
       def install
         bin.install "kraft"
@@ -46,8 +46,8 @@ class KraftkitStaging < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/unikraft/kraftkit/releases/download/v0.13.1-45-gd333620e/kraft_0.13.1-45-gd333620e_linux_amd64.tar.gz"
-        sha256 "469d2252cb09f7df82a8a842aa0deab2361aa8649a44fb3598654ce1c4e78831"
+        url "https://github.com/unikraft/kraftkit/releases/download/v0.13.1-47-g51ca7225/kraft_0.13.1-47-g51ca7225_linux_amd64.tar.gz"
+        sha256 "0b20d42bae4b8ea30732c62d89fbd0e2c621c48d2b02fce8f7703be1b8c6ae88"
 
         def install
           bin.install "kraft"
@@ -57,8 +57,8 @@ class KraftkitStaging < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/unikraft/kraftkit/releases/download/v0.13.1-45-gd333620e/kraft_0.13.1-45-gd333620e_linux_arm64.tar.gz"
-        sha256 "c32157188c346b9ad495fab34fdb112f268a96675345c1f2bee56c38cfcf671b"
+        url "https://github.com/unikraft/kraftkit/releases/download/v0.13.1-47-g51ca7225/kraft_0.13.1-47-g51ca7225_linux_arm64.tar.gz"
+        sha256 "6b38ce28e7ed2f256ab03139f3d58df08550afa54dd7f7dc771806b4f8992a40"
 
         def install
           bin.install "kraft"
